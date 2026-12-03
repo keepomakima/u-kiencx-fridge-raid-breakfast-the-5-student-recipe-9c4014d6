@@ -28,7 +28,8 @@ import sys
 TEXT = "Golden Fridge Oat Cake \u2014 egg, cheddar & yogurt. Serves 1 (10 min, 1 pan, \u224832 g protein)\n\n2 eggs\n40 g rolled oats\n100 g Greek yogurt \u2014 half in the batter, half to serve\n30 g mature cheddar, grated\n50 g frozen peas\n1 tsp butter\nSalt, pepper, a pinch of smoked paprika, 1 tsp hot sauce\n\n1. Whisk the eggs with half the yogurt, the oats, cheddar, a pinch of paprika, salt and pepper; rest 1 min while a small pan heats over medium heat.\n2. Melt the butter; tip in the peas and fry 1 min until they turn bright green.\n3. Pour in the batter and press flat with a spatula.\n4. Cook 3 min until the base is golden and the edges set, then flip in one confident move; 2 min more, until the top no longer wobbles.\n5. Slide onto a plate, dollop the rest of the yogurt on top and spoon the hot sauce over. Cut it like a cake \u2014 crisp outside, soft and cheesy inside, the cold yogurt cutting through the heat.\nSkip the flip: lid on, low heat, 3 min more \u2014 it sets right through."
 
 OUTPUT_DIR = "/output"
-ENTRY_PATH = "/output/entry.txt"
+ENTRY_FILENAME = "entry.txt"
+ENTRY_PATH = os.path.join(OUTPUT_DIR, ENTRY_FILENAME)
 
 
 def validate_entry(text: str) -> int:
