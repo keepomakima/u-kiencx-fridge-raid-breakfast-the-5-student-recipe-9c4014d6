@@ -43,12 +43,17 @@ def validate_entry(text: str) -> int:
     return 0
 
 
-def main() -> int:
-    if validate_entry(TEXT) != 0:
-        return 1
+def write_entry() -> None:
+    """Write the validated entry text to /output/entry.txt (UTF-8, LF)."""
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     with open(ENTRY_PATH, "w", encoding="utf-8", newline="\n") as f:
         f.write(TEXT)
+
+
+def main() -> int:
+    if validate_entry(TEXT) != 0:
+        return 1
+    write_entry()
     return 0
 
 
